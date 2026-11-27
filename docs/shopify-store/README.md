@@ -14,6 +14,7 @@
 2. [**PRIVACY_AND_GDPR.md**](PRIVACY_AND_GDPR.md) — Zero-PII data architecture and mandatory Shopify GDPR compliance webhook documentation (`customers/data_request`, `customers/redact`, `shop/redact`).
 3. [**FAQ.md**](FAQ.md) — Answers to common B2B checkout validation, Shopify Plus vs. Standard compatibility, and performance questions.
 4. [**SHOPIFY_LISTING_COPY.md**](SHOPIFY_LISTING_COPY.md) — Complete Shopify App Store submission copy, pricing tier breakdown, key benefits, and reviewer testing instructions.
+5. [**EULA.md**](EULA.md) — End-User License Agreement: license, billing through Shopify, merchant responsibilities, support, warranty and liability.
 
 ---
 
